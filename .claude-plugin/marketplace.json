@@ -1180,6 +1180,25 @@
       ]
     },
     {
+      "name": "sia",
+      "description": "Persistent graph memory for AI coding agents. Bi-temporal knowledge graph with cross-session recall, trust tiers, community detection, and 47 specialized skills for architecture, debugging, and knowledge capture.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/rkarim08/sia.git"
+      },
+      "author": "Ramez Karim",
+      "homepage": "https://github.com/rkarim08/sia",
+      "keywords": [
+        "memory",
+        "knowledge-graph",
+        "mcp",
+        "persistent-memory",
+        "bi-temporal",
+        "tree-sitter"
+      ]
+    },
+    {
       "name": "skill-creator",
       "description": "Create new skills, improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, update or optimize an existing skill, run evals to test a skill, or benchmark skill performance with variance analysis.",
       "author": {
